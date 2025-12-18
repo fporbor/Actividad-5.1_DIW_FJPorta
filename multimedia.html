@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mejora para hacerlo responsive -->
+    <title>Multimedia</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #115ba5;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        img, video, iframe {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Web con elementos multimedia</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Imagen</h2>
+            <img src="imagen.jpg" alt="Descripción de la imagen">
+        </section>
+
+        <section>
+            <h2>Audio</h2>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio HTML5.
+            </audio>
+        </section>
+
+        <section>
+            <h2>Vídeo</h2>
+            <video controls width="100%" height="400">
+                <source src="video.mp4" type="video/mp4">
+                Tu navegador no soporta vídeo HTML5.
+            </video>
+        </section>
+
+        <section>
+            <h2>Vídeo de YouTube</h2>
+           <iframe 
+           width="560" 
+           height="315" 
+           src="https://www.youtube.com/embed/nEviM45IGSE?si=K3U5RUOSrd2GKHHo" 
+           title="YouTube video player" 
+           frameborder="0" 
+           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+           referrerpolicy="strict-origin-when-cross-origin" 
+           allowfullscreen></iframe>
+        </section>
+
+    </main>
+
+</body>
+</html>
